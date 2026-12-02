@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "generatedAt": "2026-12-02 08:22:25",
+  "entries": [
+    {
+      "id": "1883078210393220",
+      "text": "现在的年轻人有几个听相声的？估计40岁以下的只知道郭德纲和于谦吧！",
+      "url": "https://www.toutiao.com/article/1883078210393220",
+      "author": "氢氦锂铍硼2023",
+      "read": 220331,
+      "comment": 131,
+      "like": 473,
+      "fans": 12423,
+      "category": "娱乐",
+      "time": "2026-11-30 11:59",
+      "comments_per_1k_reads": 0.59,
+      "low_fans": true,
+      "images": [
+        {
+          "local": "images/2026-12-02/1883078210393220_1.jpg",
+          "width": 1080,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "id": "1883212942151748",
+      "text": "我一直以为宝马是模仿猪的脸[捂脸]",
+      "url": "https://www.toutiao.com/article/1883212942151748",
+      "author": "地文家",
+      "read": 188302,
+      "comment": 165,
+      "like": 468,
+      "fans": 3438,
+      "category": "汽车",
+      "time": "2026-11-30 01:03",
+      "comments_per_1k_reads": 0.88,
+      "low_fans": true,
+      "images": [
+        {
+          "local": "images/2026-12-02/1883212942151748_1.jpg",
+          "width": 1080,
+          "height": 1872
+        }
+      ]
+    },
+    {
+      "id": "1883268126275584",
+      "text": "中国空间站睡眠区。",
+      "url": "https://www.toutiao.com/article/1883268126275584",
+      "author": "山哥带你看世界",
+      "read": 161790,
+      "comment": 314,
+      "like": 694,
+      "fans": 7285,
+      "category": "科学科技",
+      "time": "2026-11-30 15:40",
+      "comments_per_1k_reads": 1.94,
+      "low_fans": true,
+      "images": [
+        {
+          "local": "images/2026-12-02/1883268126275584_1.jpg",
+          "width": 1024,
+          "height": 1946
+        }
+      ]
+    },
+    {
+      "id": "1883079230998539",
+      "text": "外出旅游千万不要去山顶#登山顶看云#",
+      "url": "https://www.toutiao.com/article/1883079230998539",
+      "author": "智勇双全菠萝",
+      "read": 158654,
+      "comment": 186,
+      "like": 825,
+      "fans": 3072,
+      "category": "生活",
+      "time": "2026-11-28 13:38",
+      "comments_per_1k_reads": 1.17,
+      "low_fans": true,
+      "images": [
+        {
+          "local": "images/2026-12-02/1883079230998539_1.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "local": "images/2026-12-02/1883079230998539_2.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "local": "images/2026-12-02/1883079230998539_3.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "local": "images/2026-12-02/1883079230998539_4.jpg",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "1883020128870411",
+      "text": "这真是交心的老铁",
+      "url": "https://www.toutiao.com/article/1883020128870411",
+      "author": "喜事乐翻天",
+      "read": 153076,
+      "comment": 84,
+      "like": 305,
+      "fans": 1002,
+      "category": "情感",
+      "time": "2026-11-27 21:58",
+      "comments_per_1k_reads": 0.55,
+      "low_fans": true,
+      "images": [
+        {
+          "local": "images/2026-12-02/1883020128870411_1.jpg",
+          "width": 1080,
+          "height": 1422
+        }
+      ]
+    },
+    {
+      "id": "1883232135905280",
+      "text": "#食谱分享#拉流最火图文#爱生活爱美食#生活小妙招 #抖音图文扶持计划",
+      "url": "https://www.toutiao.com/article/1883232135905280",
+      "author": "雪野奔放滑雪橇",
+      "read": 152051,
+      "comment": 8,
+      "like": 951,
+      "fans": 243,
+      "category": "运动健身",
+      "time": "2026-11-30 06:08",
+      "comments_per_1k_reads": 0.05,
+      "low_fans": true,
+      "images": [
+        {
+          "local": "images/2026-12-02/1883232135905280_1.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "local": "images/2026-12-02/1883232135905280_2.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "local": "images/2026-12-02/1883232135905280_3.jpg",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "local": "images/2026-12-02/1883232135905280_4.jpg",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    }
+  ]
+}
